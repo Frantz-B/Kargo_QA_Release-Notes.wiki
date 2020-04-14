@@ -14,3 +14,6 @@ DM - 2444 nasdfon
 DM-2222 - asdf
 [kme-202] - alsdfasd
 alt-202 -afasd```
+
+- This was soo close to pulling text without using `.replace()`:
+`([^dm](-|^\]).[^dm])()[\w\s]+`
