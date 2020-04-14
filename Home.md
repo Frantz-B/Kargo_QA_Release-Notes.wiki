@@ -19,3 +19,4 @@ alt-202 -afasd
 
  This was soo close to pulling text without using `.replace()`:
 - `([^dm](-|^\]).[^dm])()[\w\s]+`
+- https://regex101.com/r/O9XZ4R/1/
