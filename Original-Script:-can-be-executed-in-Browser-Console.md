@@ -1,5 +1,9 @@
 # Script Version that can be executed in Browser console
-Make sure to have `moments.js` loaded either in html page or put it's code in console before executing script in Browser console
+Make sure to have `moments.js` loaded either in html page or put its code in console before executing script in Browser console.  All you have to do is modify the following variables so that you generate notes for the project and release tag you want:
+* `projectKey`
+* `releaseVersion`
+
+_
 
 ```javascript
 // Pls modify projectKey and releaseVersion variables
