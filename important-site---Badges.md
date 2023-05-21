@@ -1,3 +1,8 @@
+* https://javascript.plainenglish.io/how-to-make-custom-language-badges-for-your-profile-using-shields-io-d2aeaf016b6b
+* https://simpleicons.org/
+* https://shields.io/category/test-results
+* https://react-icons.github.io/react-icons/search?q=fire
+
 ## Built With
 
 ![Angular][Angular.io]
