@@ -14,3 +14,7 @@ This section should list any major frameworks/libraries used to bootstrap your p
 * ![Bootstrap][Bootstrap.com] [Bootstrap-url]
 
 * ![JQuery][JQuery.com]
+
+
+<!-- MARKDOWN LINKS & IMAGES -->
+[Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
